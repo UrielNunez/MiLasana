@@ -7,7 +7,7 @@ Diseño oscuro con animaciones de interacción y adaptación a movimiento reduci
 Una lista de compras en español, diseñada para el teléfono. Sitio estático sin compilación ni dependencias de ejecución.
 
 - 26 ingredientes consolidados de las notas originales, organizados por preparación.
-- Casilla «Ya tengo» exclusiva para la alacena: excluye el ingrediente del gasto y de lo pendiente. «Lo compré» registra compras de este año; deshacer devuelve el ingrediente a pendientes.
+- Selector independiente en cada ingrediente: «Me falta», «En mi alacena» o «Comprado». Alacena no suma al gasto ni a pendientes; solo «Comprado» suma al gasto. Puedes cambiar entre los tres estados directamente.
 - Precio total por ingrediente, cantidad editable, ingredientes personalizados y notas.
 - Búsqueda sin distinción de acentos y filtros por estado o preparación.
 - Listas independientes por año, historial y estimaciones de lo que falta.
@@ -19,7 +19,7 @@ La lista actual empieza sin precios ni compras. Los importes no son cotizaciones
 
 2020 incluye **solo la primera lista explícita de precios** de las notas, como referencia, sin compras confirmadas. Los bloques posteriores no tienen año identificable y no se les inventó una fecha. Las cantidades de la receta se consolidaron de las distintas versiones y pueden editarse. Los precios de referencia de 2020 no corresponden necesariamente a esas cantidades consolidadas; deben revisarse antes de presupuestar (por ejemplo, la salsa pasó de uno a dos frascos).
 
-«Gastado» suma los precios totales de los ingredientes con «Lo compré» activo. «Por comprar» suma únicamente los pendientes con precio; si faltan precios, indica que es parcial. Los ingredientes opcionales también se incluyen en la lista y los totales. Cada año representa una preparación/lista; no un registro de varias compras del mismo producto.
+«Gastado» suma los precios totales de los ingredientes en estado «Comprado». «Por comprar» suma únicamente los pendientes con precio; si faltan precios, indica que es parcial. Los ingredientes opcionales también se incluyen en la lista y los totales. Cada año representa una preparación/lista; no un registro de varias compras del mismo producto.
 
 Los datos se guardan en localStorage en cada navegador y origen. **No hay sincronización automática ni cuentas.** Para moverlos al teléfono usa «Mis datos → Descargar respaldo» e importa ese archivo desde el teléfono. Eliminar los datos del navegador elimina sus listas; conserva un respaldo.
 
